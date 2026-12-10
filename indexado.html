@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Níspero</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f1f7e9;
+    color: #333;
+}
+
+header {
+    background: #397443;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 38px;
+}
+
+nav {
+    background: #245b32;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+section {
+    background: white;
+    margin: 25px auto;
+    padding: 25px;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px #bbb;
+}
+
+h2 {
+    color: #397443;
+}
+
+img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+button {
+    background: #397443;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+footer {
+    background: #245b32;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>EL NÍSPERO</h1>
+    <p>Una planta frutal con propiedades medicinales y nutritivas</p>
+</header>
+
+<nav>
+    <a href="#origen">Origen</a>
+    <a href="#caracteristicas">Características</a>
+    <a href="#beneficios">Beneficios</a>
+    <a href="#cultivo">Cultivo</a>
+    <a href="#proteccion">Protección</a>
+</nav>
+
+<section id="origen">
+    <h2>1. Origen del níspero</h2>
+    <p>
+    El níspero japonés (Eriobotrya japonica) es un árbol
+    originario del sureste de China. Actualmente se cultiva
+    en diferentes partes del mundo, incluyendo México,
+    por sus frutos dulces y nutritivos.
+    </p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Loquat_fruit.jpg/800px-Loquat_fruit.jpg"
+    alt="Frutos del níspero">
+</section>
+
+<section id="caracteristicas">
+    <h2>2. Características</h2>
+    <ul>
+        <li>Es un árbol de hoja perenne.</li>
+        <li>Sus hojas son grandes, verdes y alargadas.</li>
+        <li>Produce flores pequeñas y blancas.</li>
+        <li>Su fruto es amarillo o anaranjado.</li>
+        <li>Puede alcanzar varios metros de altura.</li>
+    </ul>
+</section>
+
+<section id="beneficios">
+    <h2>3. Beneficios y propiedades</h2>
+    <p>El fruto del níspero contiene nutrientes importantes:</p>
+    <ul>
+        <li>Vitamina A, que contribuye a la salud visual.</li>
+        <li>Vitamina C, que ayuda al funcionamiento del sistema inmunológico.</li>
+        <li>Fibra, que favorece la digestión.</li>
+        <li>Agua, que contribuye a la hidratación.</li>
+        <li>Antioxidantes que ayudan a proteger las células.</li>
+    </ul>
+    <p><strong>Importante:</strong> Las semillas del níspero no deben consumirse,
+    porque contienen compuestos que pueden liberar sustancias tóxicas.</p>
+</section>
+
+<section id="cultivo">
+    <h2>4. Cultivo y cuidados</h2>
+    <p>Para cultivar un árbol de níspero se recomienda:</p>
+    <ul>
+        <li>Plantarse en un lugar con buena iluminación solar.</li>
+        <li>Utilizar tierra fértil y con buen drenaje.</li>
+        <li>Regar regularmente sin encharcar el suelo.</li>
+        <li>Retirar las ramas secas.</li>
+        <li>Protegerlo de plagas y enfermedades.</li>
+    </ul>
+</section>
+
+<section id="proteccion">
+    <h2>5. Protección y responsabilidades</h2>
+    <p>
+    Es importante proteger los árboles de níspero,
+    evitar la tala innecesaria, cuidar el suelo y el agua,
+    y promover su reproducción mediante la plantación.
+    También debemos evitar el uso excesivo de productos
+    químicos que dañen el medio ambiente.
+    </p>
+</section>
+
+<section>
+    <h2>6. Importancia del níspero</h2>
+    <p>
+    El níspero es importante porque proporciona alimento,
+    favorece la biodiversidad, ofrece sombra y puede
+    representar una fuente de aprovechamiento económico
+    para las familias productoras.
+    </p>
+</section>
+
+<section>
+    <h2>¿Sabías qué?</h2>
+    <p id="dato">El níspero produce frutos de sabor dulce y ligeramente ácido.</p>
+    <button onclick="mostrarDato()">Descubrir otro dato</button>
+</section>
+
+<footer>
+    <p>Proyecto escolar: El Níspero</p>
+    <p>Conocer, valorar y proteger las plantas.</p>
+</footer>
+
+<script>
+function mostrarDato() {
+    const datos = [
+        "El níspero puede crecer como árbol ornamental.",
+        "Sus flores suelen aparecer durante el otoño o invierno.",
+        "Su fruto tiene una pulpa jugosa y de color anaranjado.",
+        "Las hojas del níspero son grandes y resistentes."
+    ];
+
+    let numero = Math.floor(Math.random() * datos.length);
+    document.getElementById("dato").textContent = datos[numero];
+}
+</script>
+
+</body>
+</html>
